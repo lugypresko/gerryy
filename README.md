@@ -1,46 +1,20 @@
-# Gerry — Experimenting with AI-Powered Conversational Performance
+# Gerry — Creating a short video shouldn't require running a studio
 
-**What if making expressive video felt more like a conversation than a production workflow?**
+### 1. The problem, in one sentence
+Turning an idea into an expressive short video can require too many separate steps for someone who simply wants to talk naturally.
 
-Gerry is an experimental browser-based project exploring the interface between **real-time interaction, generative AI, voice, and animated character performance**.
+### 2. What I built
+I explored a browser experience where conversation, an animated character and recording come together.
+The prototype combines voice interaction with character movement and on-screen performance.
+I used it to test what a more conversational video-creation experience might feel like.
 
-## What the repository explores
+### 3. What works today
+**Experimental prototype—not a finished commercial video studio.** The repository has a browser application, server, tests and development history covering voice performance, character movement, recording and Hebrew/RTL interaction. These artifacts show implementation work, **not** a validated one-click publishing experience or customer adoption. [Technical setup](docs/TECHNICAL_README.md).
 
-- **Conversational character experience:** speech and generated-response integrations.
-- **Expressive presentation:** animated character / puppet behavior and performance-oriented interaction.
-- **Browser delivery:** React and TypeScript interface with an Express-based server.
-- **Multimodal iteration:** experiments involving voice, recording, animation, and Hebrew/RTL experience.
+### 4. What I learned
+The product question goes beyond generating a voice response: natural interaction also depends on the timing and coordination of voice, character performance and recording. The repo records iterations on those parts; I have not established that the whole experience is simple enough for an end user.
 
-## Stack
+### 5. Who this matters to—and what comes next
+**CTO / product leader:** a grounded example of multimodal AI experimentation. **Recruiter:** evidence of zero-to-one product exploration and iteration. **Potential user:** an early concept for conversational content creation.
 
-React · TypeScript · Vite · Express · WebSockets · Google GenAI SDK.
-
-## Run locally
-
-```bash
-npm install
-# Configure required variables from .env.example
-npm run dev
-```
-
-To inspect quality gates and packaging:
-
-```bash
-npm run lint
-npm test
-npm run build
-```
-
-Consult [.env.example](.env.example), [package.json](package.json), [server.ts](server.ts), and [tests](tests) for the actual integration requirements.
-
-## What is verified
-
-The repository contains a runnable application structure, application/server code, and tests. Development history includes work on voice performance, puppet dynamics, recording, and RTL/Hebrew interaction. **This is an experimental prototype, not a claim of a polished, independently usability-tested commercial video studio or demonstrated customer traction.**
-
-## Product question
-
-Can conversational interaction replace part of the complexity of creating and performing short-form media? The project is a vehicle for learning about that question, not evidence that it has been solved.
-
-## Portfolio perspective
-
-Gerry demonstrates **zero-to-one product exploration** across UX, speech, real-time interfaces, and AI-enabled development.
+**Next step:** run observed user sessions and measure time from idea to usable clip, editing effort and completion rate.
